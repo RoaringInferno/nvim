@@ -1,0 +1,5 @@
+vim.api.nvim_create_user_command("Clip", function(opts)
+    vim.cmd(":normal ggVG\"+y<CR>``")
+    print("Copied buffer to system clipboard")
+end, { desc = "Copy entire buffer to clipboard." })
+vim.keymap.set("n", "<leader>clip", ":Clip<CR>")
