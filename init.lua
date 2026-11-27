@@ -31,11 +31,12 @@ Plug('emmanueltouzery/decisive.nvim') -- view csv files
 Plug('folke/twilight.nvim') -- surrounding dim
 Plug('lukas-reineke/indent-blankline.nvim') -- indent depth line
 Plug('sainnhe/gruvbox-material') -- colorscheme
-Plug ('hrsh7th/nvim-cmp') -- autocomplete
-Plug ('hrsh7th/cmp-nvim-lsp') -- lsp autocomplete
-Plug ('hrsh7th/cmp-buffer') -- buffer autocomplete
-Plug ('hrsh7th/cmp-path') -- path autocomplete
-Plug ('hrsh7th/cmp-cmdline') -- cmdline autocomplete
+Plug('hrsh7th/nvim-cmp') -- autocomplete
+Plug('hrsh7th/cmp-nvim-lsp') -- lsp autocomplete
+Plug('hrsh7th/cmp-buffer') -- buffer autocomplete
+Plug('hrsh7th/cmp-path') -- path autocomplete
+Plug('hrsh7th/cmp-cmdline') -- cmdline autocomplete
+Plug('jake-stewart/multicursor.nvim') -- multicursor
 
 vim.call('plug#end')
 
@@ -53,6 +54,7 @@ require("plugins.lualine")
 require("plugins.blankline")
 require("plugins.cmp")
 require("plugins.barbar")
+require("plugins.multicursor")
 
 require("lang.cxx")
 -- require("lang.python")

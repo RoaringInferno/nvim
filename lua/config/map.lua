@@ -53,7 +53,7 @@ map('t', '<Esc>', '<C-\\><C-n><CMD>lua require("FTerm").close()<CR>') --preserve
 map("n", "<leader>w", ":w<CR>") --write but one less key
 map("n", "<leader>mv", ":!mv % ") --move a file to a new dir
 map("n", "<leader>W", ":set wrap!<CR>") --toggle wrap
-map("n", "<leader>l", ":Twilight<CR>") --surrounding dim
+map("n", "<leader>ll", ":Twilight<CR>") --surrounding dim
 
 map("n", "<leader>id", "gg=G``")
 map("n", "J", "mzJ`z")
@@ -76,7 +76,7 @@ map("n", "<leader>ma", function() --quick make in dir of buffer
 end)
 
 
-map("n", "<leader>nn", function() --toggle relative vs absolute line numbers
+map("n", "<leader>ln", function() --toggle relative vs absolute line numbers
 	if vim.wo.relativenumber then
 		vim.wo.relativenumber = false
 		vim.wo.number = true
