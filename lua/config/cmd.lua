@@ -25,7 +25,7 @@ vim.api.nvim_create_user_command("SnipHarden", function()
         ls.unlink_current()
         count = count + 1
     end
-    print(("Hardened %d snippet packs"):format(count))
+    print(("Hardened %d snippets"):format(count))
 end, {})
 vim.api.nvim_create_user_command("SnipList", function()
     local snippets = sm.list()
