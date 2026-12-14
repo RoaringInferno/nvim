@@ -65,9 +65,11 @@ map("v", "<leader>d", "\"_d")
 map("n", "<leader>d", "\"_d")
 map("v", "<leader>p", "\"_dP")
 
-vim.keymap.set("n", "[d", function() vim.diagnostic.jump({ count = -1 }) end)
-vim.keymap.set("n", "]d", function() vim.diagnostic.jump({ count =  1 }) end)
-vim.keymap.set("n", "<leader>e", function() vim.diagnostic.open_float() end)
+
+
+map("n", "[d", function() vim.diagnostic.jump({ count = -1 }) end)
+map("n", "]d", function() vim.diagnostic.jump({ count =  1 }) end)
+map("n", "<leader>e", function() vim.diagnostic.open_float() end)
 
 map("n", "<leader>ma", function() --quick make in dir of buffer
 	local bufdir = vim.fn.expand("%:p:h")

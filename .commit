@@ -1,0 +1,6 @@
+(feat) Snippets
+
+
+Removed render-markdown, decisive, and Rust object formatter.
+
+Added LuaSnip and integrated it with the autocomplete. 

@@ -37,8 +37,7 @@ local options = {
     ignorecase = true, --ignore case while searching
     smartcase = true, --but do not ignore if caps are used
 
-    conceallevel = 2, --markdown conceal
-    concealcursor = "nc",
+    conceallevel = 0,
 
     splitkeep = 'screen', --stablizie window open/close
 

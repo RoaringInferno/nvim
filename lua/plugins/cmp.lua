@@ -1,4 +1,5 @@
 local cmp = require("cmp")
+local ls = require("luasnip")
 
 vim.opt.completeopt = { "menu", "menuone", "noselect" }
 
@@ -70,16 +71,17 @@ local kind_icons = {
 
 local source_icons = {
     nvim_lsp = "{LSP}",
-    -- luasnip = "{Snp}",
+    luasnip = "{Snp}",
     buffer = "{Buf}",
     path = "{Pth}"
 }
 
 cmp.setup({
-    snippet = { expand = function(args) vim.snippet.expand(args.body) end, },
+    snippet = { expand = function(args) ls.lsp_expand(args.body) end, },
 
     sources = cmp.config.sources({
         { name = "nvim_lsp" },
+        { name = "luasnip" },
         { name = "path" },
         { name = "buffer" },
     }),
@@ -139,6 +141,9 @@ cmp.setup({
                 fallback()
             end
         end, { "i", "s" }),
+
+        ["<C-k>"] = cmp.mapping(function() if ls.expand_or_jumpable() then ls.expand_or_jump() end end, { "i", "s" }),
+        ["<C-j>"] = cmp.mapping(function() if ls.jumpable(-1) then ls.jump(-1) end end, { "i", "s" }),
     }),
 })
 
@@ -163,4 +168,10 @@ cmp.setup.cmdline(":", {
     matching = {
         disallow_symbol_nonprefix_matching = false,
     },
+})
+
+require("luasnip").config.setup({
+    history = true,
+    update_events = "TextChanged,TextChangedI",
+    enable_autosnippets = true,
 })

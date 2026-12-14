@@ -5,8 +5,6 @@ local function map(m, k, v) vim.keymap.set(m, k, v, { noremap = true, silent = t
 
 map({"n", "x"}, "<up>", function() mc.lineAddCursor(-1) end)
 map({"n", "x"}, "<down>", function() mc.lineAddCursor(1) end)
-map({"n", "x"}, "<leader><up>", function() mc.lineSkipCursor(-1) end)
-map({"n", "x"}, "<leader><down>", function() mc.lineSkipCursor(1) end)
 
 map({"n", "x"}, "<leader>n", function() mc.matchAddCursor(1) end)
 map({"n", "x"}, "<leader>N", function() mc.matchAddCursor(-1) end)

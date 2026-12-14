@@ -25,9 +25,8 @@ Plug('windwp/nvim-autopairs') -- autopairs
 Plug('numToStr/Comment.nvim') -- easier comments
 Plug('ibhagwan/fzf-lua') -- fuzzy finder and grep
 Plug('numToStr/FTerm.nvim') -- floating terminal
-Plug('ron-rs/ron.vim') -- ron syntax highlighting
-Plug('MeanderingProgrammer/render-markdown.nvim') -- render md inline
-Plug('emmanueltouzery/decisive.nvim') -- view csv files
+-- Plug('MeanderingProgrammer/render-markdown.nvim') -- render md inline
+-- Plug('emmanueltouzery/decisive.nvim') -- view csv files
 Plug('folke/twilight.nvim') -- surrounding dim
 Plug('lukas-reineke/indent-blankline.nvim') -- indent depth line
 Plug('sainnhe/gruvbox-material') -- colorscheme
@@ -36,7 +35,9 @@ Plug('hrsh7th/cmp-nvim-lsp') -- lsp autocomplete
 Plug('hrsh7th/cmp-buffer') -- buffer autocomplete
 Plug('hrsh7th/cmp-path') -- path autocomplete
 Plug('hrsh7th/cmp-cmdline') -- cmdline autocomplete
+Plug('saadparwaiz1/cmp_luasnip') -- snippet autocomplete
 Plug('jake-stewart/multicursor.nvim') -- multicursor
+Plug('L3MON4D3/LuaSnip') -- snippets
 
 vim.call('plug#end')
 
@@ -55,6 +56,7 @@ require("plugins.blankline")
 require("plugins.cmp")
 require("plugins.barbar")
 require("plugins.multicursor")
+require("plugins.luasnip")
 
 require("lang.cxx")
 -- require("lang.python")
